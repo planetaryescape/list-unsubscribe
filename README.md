@@ -1,3 +1,6 @@
+> [!NOTE]
+> This crate moved to [`planetaryescape/mxr/packages/list-unsubscribe`](https://github.com/planetaryescape/mxr/tree/main/packages/list-unsubscribe) and publishes independently to [crates.io/crates/list-unsubscribe](https://crates.io/crates/list-unsubscribe). This repository is archived.
+
 # list-unsubscribe
 
 [![Crates.io](https://img.shields.io/crates/v/list-unsubscribe.svg)](https://crates.io/crates/list-unsubscribe)
